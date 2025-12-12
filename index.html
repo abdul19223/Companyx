@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <!-- Please insert logo for icon on google's tab -->
+    <link rel="icon" href="assets/companyx-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>Company X | Home</title>
+</head>
+<body>
+    <div id = "body">
+        <div id = "bodyContainer">
+            <div id = "nav">
+                <button type="button" class = "nav-btn" style="padding: 0px;" id = "more">
+                    <img src="assets/more.png" width="70px">
+                </button>
+                <div id = "nav-drop-container">
+                    <a href="index.html"><button type="button" class = "nav-drop">HOME</button></a>
+                    <br>
+                    <a href="about.html"><button type="button" class = "nav-drop">ABOUT US</button></a>
+                    <br>
+                    <button type="button" class = "nav-drop" id = "nav-drop-services">SERVICES</button>
+                    <div id = "nav-drop-services-btns">
+                        <a href="design-development.html"><button type="button" class = "nav-drop" style="width: 300px">Design Development</button></a> <br>
+                        <a href="quantity-surveying-and-cost-consulting.html"><button type="button" class = "nav-drop" style="width: 300px">Quantity Surveying and Cost Consulting</button> </a> <br>
+                        <a href="engineering.html"><button type="button" class = "nav-drop" style="width: 300px">Engineering</button></a>
+                    </div>
+                    <br>
+                    <a href="portfolio.html"><button type="button" class = "nav-drop">PORTFOLIO</button></a>
+                    <br>
+                    <a href="contact-us.html"><button type="button" class = "nav-drop" >CONTACT US</button></a>
+                </div>
+                <a href="index.html"><button type="button" class = "nav-btn">HOME
+                </button></a><a href="about.html"><button type="button" class = "nav-btn">ABOUT US
+                </button></a><button type="button" class = "nav-btn" id = "services-btn">SERVICES
+                </button><a href="portfolio.html"><button type="button" class = "nav-btn">PORTFOLIO
+                </button></a><a href="contact-us.html"><button type="button" class = "nav-btn" style="margin-right: 40px;">CONTACT US</button>
+                </a>
+                <div id = "services-btns">
+                    <a href="design-development.html"><button type="button" id = "drop-menu1">Design Development</button></a> <br>
+                    <a href="quantity-surveying-and-cost-consulting.html"><button type="button" id = "drop-menu2">Quantity Surveying and Cost Consulting</button> </a> <br>
+                    <a href="engineering.html"><button type="button" id = "drop-menu3">Engineering</button></a>
+                </div>
+            </div> 
+            <div>
+                <!-- logo file goes hear -->
+                <img src="assets/companyx-logo.png" id = "logo">
+            </div>
+            <div id = "slide-bg"></div>
+            <div id = "slide-images">
+                <!-- These photos must be 1920px wide and 867px tall -->
+                <div id = "slide1"></div>
+                <div id = "slide2"></div>
+                <div id = "slide3"></div>
+                <div id = "slide4"></div>
+                <div id = "slide5"></div>
+            </div>
+            <div id = "home-title-container">
+                <!-- You can change the font size of this by putting (style = "font-family: (your font);") in h1 tag with id home title -->
+                <h1 id = "home-title">
+                    Company X
+                </h1>
+                <h1 id = "home-slogan">
+                    Design & Build
+                </h1>
+            </div>
+            <div id = "content">
+                <div id = "home-para-container">
+                    <!-- Starting paragraphs -->
+                    <p id = "home-para">
+                        Company X was established in 2022 with the aim of providing the total construction 
+                        Solutions of Architectural, Civil and Cost consultancy services towards the constantly 
+                        evolving needs of the property market while understanding the difficulties that the 
+                        stakeholders are facing within the industry. 
+                        <br>
+                        <br>
+                        With the aim of satisfying our clients by providing unique and best quality output at all times, we offer our services to 
+                        many sectors including and not limited to Residential, Commercial, Industrial, Hotel and Villa projects. 
+                    </p>
+                    <img src="assets/gear.png" id = "left-gear">
+                    <img src="assets/small-gear.png" id = "left-small-gear">
+                    <img src="assets/gear.png" id = "right-gear">
+                    <img src="assets/small-gear.png" id = "right-small-gear">
+                </div>
+                <hr id = "home-line1">
+                <div id = "home-services">
+                    <div id = "home-architectural">
+                        <h1 id = "home-service-title">
+                            Architectural <br> Designing Solution
+                        </h1>
+                        <hr id = "home-service-line">
+                        <!-- Notes For Archetechtural design solutions -->
+                        <!-- When adding a note it is recommended to add the same number of notes for the other the services as well -->
+                        <h1 id = "home-service-notes">
+                            - Schematic Drawings <br> 
+                            - Development Permits <br>
+                            - Working Drawings <br>
+                            - Interior and Exterior 3D -<br> images/Videos <br> 
+                            - Drafting Services
+                        </h1>
+                        <a href="design-development.html" style="text-decoration: none;">
+                            <button type="button" id = "home-archetechtural-learn-more">
+                                Learn More
+                            </button>
+                        </a>
+                    </div>
+                    <div id = "home-engineer">
+                        <h1 id = "home-service-title">
+                            Engineering <br> Solutions
+                        </h1>
+                        <!-- Notes For Engineering design solutions -->
+                        <!-- When adding a note it is recommended to add the same number of notes for the other the services as well -->
+                        <hr id = "home-service-line">
+                        <h1 id = "home-service-notes">
+                            - Project Scheduling<br>
+                        	- Bar Bending Schedule<br>- Preparations
+                        </h1>
+                        <a href="engineering.html" style="text-decoration: none;">
+                            <button type="button" id = "home-archetechtural-learn-more">
+                                Learn More
+                            </button>
+                        </a>
+                    </div>
+                    <div id = "home-cost-consultance">
+                        <!-- It is recommended for the title to be smaller but atleast have a <br> tag in the middle-->
+                        <h1 id = "home-service-title">
+                            Cost Consultancy/Quantity <br> Surveying Solutions
+                        </h1>
+                        <!-- Notes For Cost Consultancy/Quantity Surveying Solutions design solutions -->
+                        <!-- When adding a note it is recommended to add the same number of notes for the other the services as well -->
+                        <hr id = "home-service-line">
+                        <h1 id = "home-service-notes">
+                            - Takeoffs <br>
+	                        - BOQ/Estimate preparation <br>
+	                        - Material Calculations/BOM <br>
+                        </h1>
+                        <a href="quantity-surveying-and-cost-consulting.html" style="text-decoration: none;">
+                            <button type="button" id = "home-archetechtural-learn-more">
+                                Learn More
+                            </button>
+                        </a>
+                    </div>
+                    <div>
+                        <img src="assets/building-animation-bg.png" id = "building-animation-bg" width = "100%">
+                        <img src="assets\building-animation-bottom2.png" id = "building-animation-bottom">
+                        <img src="assets/building-animation-top2.png" id = "building-animation-top">
+                    </div>
+                    <div id = "building-animation-cover">
+                        <h1 id = "home-core-value-title">
+                            The Core Company Values
+                        </h1>
+                        <!-- Text for core values -->
+                        <p id = "home-core-value-para">
+                            We are constantly growing, learning, and improving and our partners are steadily increasing. 
+                            50+ projects are a sizable number that we are currently on:
+                        </p>
+                    </div>
+                </div>
+                <div id = "home-why-container">
+                    <div id = "home-why-decoration"></div>
+                    <hr id = "home-reason1-line">
+                    <hr id = "home-reason2-line">
+                    <hr id = "home-reason3-line">
+                    <hr id = "home-reason4-line">
+                    <hr id = "home-reason5-line">
+                    <div id = "home-why">
+                        <h1 id = "home-why-title">Why?</h1>
+                    </div>
+                    <div id = "home-why-reason1">
+                        <img src="assets/work-ethics.png" width="75%">
+                        <h1 id = "home-why-reason-title">
+                            Ethical work practices
+                        </h1>
+                    </div>
+                    <div id = "home-why-reason2">
+                        <img src="assets/standard-requirements.png" width="75%">
+                        <h1 id = "home-why-reason-title">
+                            Compliancy with all <br> standard requirements
+                        </h1>
+                    </div>
+                    <div id = "home-why-reason3">
+                        <img src="assets/softwareupdate.png" width="75%">
+                        <h1 id = "home-why-reason-title">
+                            Use of up to date softwares
+                        </h1>
+                    </div>
+                    <div id = "home-why-reason4">
+                        <img src="assets/client-satisfaction.png" width="75%">
+                        <h1 id = "home-why-reason-title">
+                            Satisfaction of the client
+                        </h1>
+                    </div>
+                    <div id = "home-why-reason5">
+                        <img src="assets/innovation.png" width="75%">
+                        <h1 id = "home-why-reason-title">
+                            Innovative and sustainable ideas
+                        </h1>
+                    </div>
+                </div>
+            </div>
+            <div id = "footer">
+                <h1 id = "footer-text">
+                    777 Bay Street, Toronto, Canada <br>
+                    M5B 2H7 <br>
+                    +1 (647) 764 2058 <br>
+                    info@companyx.com <br>
+                </h1>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

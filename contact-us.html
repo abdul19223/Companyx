@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <!-- Please insert logo for icon on google's tab -->
+    <link rel="icon" href="assets/companyx-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>Company X | Contact Us</title>
+</head>
+<body>
+    <div id = "body">
+        <div id = "bodyContainer">
+            <div id = "nav">
+                <button type="button" class = "nav-btn" style="padding: 0px;" id = "more">
+                    <img src="assets/more.png" width="70px">
+                </button>
+                <div id = "nav-drop-container">
+                    <a href="index.html"><button type="button" class = "nav-drop">HOME</button></a>
+                    <br>
+                    <a href="about.html"><button type="button" class = "nav-drop">ABOUT US</button></a>
+                    <br>
+                    <button type="button" class = "nav-drop" id = "nav-drop-services">SERVICES</button>
+                    <div id = "nav-drop-services-btns">
+                        <a href="design-development.html"><button type="button" class = "nav-drop" style="width: 300px">Design Development</button></a> <br>
+                        <a href="quantity-surveying-and-cost-consulting.html"><button type="button" class = "nav-drop" style="width: 300px">Quantity Surveying and Cost Consulting</button> </a> <br>
+                        <a href="engineering.html"><button type="button" class = "nav-drop" style="width: 300px">Engineering</button></a>
+                    </div>
+                    <br>
+                    <a href="portfolio.html"><button type="button" class = "nav-drop">PORTFOLIO</button></a>
+                    <br>
+                    <a href="contact-us.html"><button type="button" class = "nav-drop" >CONTACT US</button></a>
+                </div>
+                <a href="index.html"><button type="button" class = "nav-btn">HOME
+                </button></a><a href="about.html"><button type="button" class = "nav-btn">ABOUT US
+                </button></a><button type="button" class = "nav-btn" id = "services-btn">SERVICES
+                </button><a href="portfolio.html"><button type="button" class = "nav-btn">PORTFOLIO
+                </button></a><a href="contact-us.html"><button type="button" class = "nav-btn" style="margin-right: 40px;">CONTACT US</button>
+                </a>
+                <div id = "services-btns">
+                    <a href="design-development.html"><button type="button" id = "drop-menu1">Design Development</button></a> <br>
+                    <a href="quantity-surveying-and-cost-consulting.html"><button type="button" id = "drop-menu2">Quantity Surveying and Cost Consulting</button> </a> <br>
+                    <a href="engineering.html"><button type="button" id = "drop-menu3">Engineering</button></a>
+                </div>
+            </div> 
+            <div>
+                <!-- logo file goes hear -->
+                <img src="assets/companyx-logo.png" id = "logo">
+            </div>            
+            <div id = "content">
+                <div id = "contact-bg">
+
+                </div>
+                <div id = "contact-form">
+                    <!-- Insert Email to recieve message -->
+                    <form action="https://formsubmit.co/info@companyx.com" method="POST">
+                        <input type="hidden" name="_subject" value="New submission!">
+                        <input type="text" name="firstname" placeholder="First Name" class = "contact-name" maxlength = "30" required>
+                        <input type="text" name="lastname" placeholder="Last Name" class = "contact-name" maxlength = "30" required><br>
+                        <input type="email" name="email" placeholder="Email Address" id = "contact-email" maxlength = "320" required><br>
+                        <textarea name="text" placeholder = "Message" required  id="contact-message" maxlength="1200"></textarea><br>
+                        <button type="submit" id = "contact-submit">Submit</button>
+                   </form>
+                </div>
+                <div id = "contact-info">
+                    <!-- This iframe is a google map. You can go to google maps and search the destination you want,
+                         then select "Share" click "Embed a map" and replace this iframe line with the on it shows-->                    
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2886.4080083587!2d-79.38442359999999!3d43.6604836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b34b5c9405bd9%3A0xae2f0fefbd5f2665!2s777%20Bay%20St.%2C%20Toronto%2C%20ON%20M5B%202H7!5e0!3m2!1sen!2sca!4v1662126240528!5m2!1sen!2sca" width="1000" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <!-- This is the information about the address, phone number and email-->
+                    <h1 id = "contact-info-written">
+                        777 Bay Street
+                    </h1>
+                    <h1 id = "contact-info-written">
+                        Toronto, Canada
+                    </h1>
+                    <h1 id = "contact-info-written">
+                        M5B 2H7
+                    </h1>
+                    <h1 id = "contact-info-written">
+                        +1 (647) 764 2058 
+                    </h1>
+                    <h1 id = "contact-info-written">
+                        info@companyx.com
+                    </h1>
+                </div>
+            </div>
+            <div id = "footer">
+                <h1 id = "footer-text">
+                    777 Bay Street, Toronto, Canada <br>
+                    M5B 2H7 <br>
+                    +1 (647) 764 2058 <br>
+                    info@companyx.com <br>
+                </h1>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
